@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-03-26",
+  "notes": [
+    {
+      "site_slug": "alibaba",
+      "path": "site_notes/alibaba.md",
+      "sha256": "673db9571c216b0c562fcd6ecf881d284177c9723219a11c44116de5b487a4aa",
+      "content_version": 1,
+      "verified_at": "2026-03-24",
+      "public_safe": true,
+      "access_mode": "public",
+      "method_type": "session_bootstrap_api"
+    },
+    {
+      "site_slug": "bytedance",
+      "path": "site_notes/bytedance.md",
+      "sha256": "9d9068b3109782083f775ef41633349c24b85512dacf908b60d6212aa2c95889",
+      "content_version": 1,
+      "verified_at": "2026-03-24",
+      "public_safe": true,
+      "access_mode": "public",
+      "method_type": "browser_rendered_search_plus_detail_page"
+    },
+    {
+      "site_slug": "feishu",
+      "path": "site_notes/feishu.md",
+      "sha256": "7c174ae621cc8de35a56279912ac2f83b072bfb3e832f41c2ec970f8e0d163e5",
+      "content_version": 1,
+      "verified_at": "2026-03-24",
+      "public_safe": true,
+      "access_mode": "public",
+      "method_type": "browser_har_signed_api"
+    },
+    {
+      "site_slug": "kuaishou",
+      "path": "site_notes/kuaishou.md",
+      "sha256": "b48c299f03ffd483a575b258ac723e05dbcb20329c223a84643ae3db82c07002",
+      "content_version": 1,
+      "verified_at": "2026-03-24",
+      "public_safe": true,
+      "access_mode": "public",
+      "method_type": "official_json_api"
+    },
+    {
+      "site_slug": "meituan",
+      "path": "site_notes/meituan.md",
+      "sha256": "3af819d195bf59e1fdfd4160574256a55300ca162c2977bb5749a2c55df93b69",
+      "content_version": 1,
+      "verified_at": "2026-03-24",
+      "public_safe": true,
+      "access_mode": "public",
+      "method_type": "official_json_api"
+    },
+    {
+      "site_slug": "xiaohongshu",
+      "path": "site_notes/xiaohongshu.md",
+      "sha256": "c9016b30efc1a27f99c16bdb2f37c8efa870b26cb93dc26ca0a2269fa06662b6",
+      "content_version": 1,
+      "verified_at": "2026-03-24",
+      "public_safe": true,
+      "access_mode": "public",
+      "method_type": "official_json_api"
+    }
+  ]
+}
